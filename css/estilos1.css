@@ -1,0 +1,33 @@
+*{
+    margin: 5px;
+    padding: 10px;
+    border: 0px;
+}
+
+body{
+    background-color: yellow;
+}
+
+header{
+    background-color: greenyellow;
+    width: auto;
+    height: 50px;
+}
+nav{
+    background-color: chocolate;
+
+}
+
+section{
+    background-color: azure;
+    width: auto;
+    height: 50px;
+
+}
+
+aside{
+    background-color: aquamarine;
+}
+footer{
+    background-color: green;
+}

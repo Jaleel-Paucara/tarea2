@@ -1,0 +1,44 @@
+*{
+    margin: 5px;
+    padding: 10px;
+    border: 0px;
+}
+body{
+    background-color: yellow;
+    padding: 2px;
+
+}
+header{
+    background-color: greenyellow;
+}
+nav{
+    background-color: chocolate;
+
+}
+section{
+    background-color: azure;
+}
+aside{
+    background-color: blue;
+}
+
+.c1{
+    background-color: thistle;
+    width: 50px;
+    height: 50px;
+}
+.c2{
+    background-color: tomato;
+    width: 50px;
+    height: 50px;
+}
+.c3{
+    background-color: steelblue;
+    width: 50px;
+    height: 50px;
+}
+.c4{
+    background-color: sienna;
+    width: 50px;
+    height: 50px;
+}
